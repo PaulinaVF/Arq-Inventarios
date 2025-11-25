@@ -7,8 +7,6 @@
 
 import Foundation
 
-import Foundation
-
 // MovementsController
 class EntryViewModel: ObservableObject {
     @Published var products: [EntryProduct] = []
